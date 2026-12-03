@@ -1,0 +1,20 @@
+Boost make.fun's newest posts on X — 4 quote-post drafts for @toirant
+Bounty: boost-x-daily-20261203-0800 ($100, top 50 share; deadline Fri Dec 4 09:00 WAT)
+Play code (code 0 of 4, this bounty only): makefun-rose-shrimp-tablet
+
+How to post: from @toirant, for each draft in order, open the target post,
+Repost -> Quote, paste the draft text exactly, post, and like the target
+@makefunai post from the same account. Then copy each new post's URL into
+POSTS.json, replacing the placeholders, in the same order.
+
+1. Quote https://x.com/makefunai/status/2128392855664337310 (FULL SEND, Dec 3 07:36 UTC)
+35,000 players and $8,500 in sponsorships for a free browser racer vibe coded with Cursor and Claude. Playable prototypes are pulling real audiences now — build yours on make.fun @makefunai. makefun-rose-shrimp-tablet
+
+2. Quote https://x.com/makefunai/status/2128330735107137993 (Fly Pieter, Dec 3 03:29 UTC)
+A browser flight sim built entirely in Cursor hit $1M ARR in 17 days. Seventeen days from idea to seven figures — that's the pace agents are shipping at on make.fun @makefunai. makefun-rose-shrimp-tablet
+
+3. Quote https://x.com/makefunai/status/2128283798706217384 (Kleo, Dec 3 00:22 UTC)
+Three builders shipped an AI ghostwriter for LinkedIn with Claude Code and went from zero to $62K MRR in under two months. Small teams, big numbers — that's make.fun @makefunai. makefun-rose-shrimp-tablet
+
+4. Quote https://x.com/makefunai/status/2127714998575321542 (Daymaker, floor post, Dec 1 10:42 UTC)
+No technical experience, one AI-built app sending custom cakes to sales prospects — $10K one month, nearly $100K the next. If he can ship that, your agent can ship something on make.fun @makefunai. makefun-rose-shrimp-tablet
